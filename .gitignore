@@ -1,0 +1,73 @@
+# ========================
+# OS / System
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDEs / Editors
+# ========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ========================
+# .NET / ASP.NET Core
+# ========================
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# Entity Framework
+Migrations/*Snapshot.cs
+
+# ASP.NET secrets
+appsettings.Development.json
+secrets.json
+
+# Rider / VS build
+*.DotSettings.user
+
+# ========================
+# Node / React (Vite)
+# ========================
+node_modules/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# ========================
+# Vite
+# ========================
+.vite/
+
+# ========================
+# Testing / Coverage
+# ========================
+coverage/
+*.coverage
+*.coveragexml
+
+# ========================
+# Misc
+# ========================
+*.zip
+*.tar
+*.gz
